@@ -22,7 +22,7 @@ Les mêmes demandes arrivent aussi par e-mail, noyées entre les newsletters.
 5. **Validation humaine** : rien n'est créé sans un clic de l'utilisateur. Il corrige, coche, valide.
 6. **Agenda** : les échéances validées apparaissent dans Google Agenda, Apple Calendrier ou Outlook, avec un rappel. Une tâche cochée met l'agenda à jour.
 
-La publicité et les simples informations sont reconnues et mises de côté, sans créer de tâche.
+La publicité et les simples informations sont reconnues et mises de côté, sans créer de tâche. Les obligations qui reviennent (TVA, cotisations, déclarations annuelles) deviennent des rappels récurrents. L'utilisateur peut créer ses propres dossiers, et l'app lui en suggère d'après le courrier reçu.
 
 ## Comment ça marche
 
@@ -48,6 +48,12 @@ Plutôt que d'écrire un pilote par marque, Horizon Courrier s'appuie sur ce que
 ### Les e-mails, sans accès à votre boîte
 Pas besoin de nous donner accès à votre messagerie : une simple règle de transfert (« tout ce qui vient de l'URSSAF, des impôts et de ma banque ») envoie les e-mails utiles vers l'adresse de dépôt.
 
+Si l'adresse reçoit aussi du bruit, un tri en deux temps s'en charge :
+- les newsletters, publicités, spams et réponses automatiques sont repérés avant toute analyse ;
+- l'IA distingue ensuite une publicité d'une vraie prise de contact (client, prospect, particulier).
+
+Les messages de l'administration ne sont jamais écartés. Rien n'est supprimé : les messages mis de côté restent consultables, et chacun peut fixer ses règles (toujours accepter une adresse, bloquer un domaine).
+
 ### Briques techniques (vue d'ensemble)
 | Brique | Choix |
 |---|---|
@@ -72,7 +78,8 @@ Le courrier d'une entreprise est sensible. Nos engagements, formulés honnêteme
 
 ## Feuille de route
 
-- [x] **Semaine 1** — Moteur de lecture IA, adresse de dépôt (scanners + e-mails), app web de validation, dossiers, tâches, agenda *(premier courrier réel lu et classé le 2 décembre 2026)*
+- [x] **Semaine 1** — Moteur de lecture IA, adresse de dépôt (scanners + e-mails), app web de validation, dossiers, tâches, agenda *(premier courrier réel lu et classé le 2 décembre 2026 ; ajoutés le même jour : visionneuse de documents, rappels récurrents, gestion et suggestion de dossiers, filtrage des e-mails)*
+- [ ] **En cours** — Réception des e-mails en production (adresse de dépôt sur scan.horizonmakers.fr), puis test sur une dizaine de courriers réels
 - [ ] **Semaine 2** — App mobile iOS / Android : scan du courrier avec détection automatique des bords
 - [ ] **Semaine 3** — App ordinateur Mac / Windows : dossier surveillé et scan réseau
 - [ ] **Semaine 4** — Bêta privée avec 5 à 10 TPE
