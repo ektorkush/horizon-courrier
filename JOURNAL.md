@@ -1,5 +1,16 @@
 # Journal de bord
 
+## 2 décembre 2026 (nuit) — Ergonomie, visionneuse et dossiers
+
+- Rappels récurrents : l'analyse repère les obligations qui reviennent (TVA, CFE, cotisations, échéances de contrat) et propose des rappels ; cocher un rappel crée automatiquement le suivant. Les dates déduites du calendrier officiel sont signalées « à vérifier ».
+- Nouvelle fiche courrier : synthèse en haut (titre, montant, échéance, urgence, références), document au centre, tâches à droite avec la décision toujours visible.
+- Visionneuse intégrée : zoom par curseur avec repère 100 % et zooms prédéfinis, ajustement à la largeur de lecture, page entière, rotation, navigation entre pages, déplacement à la main, plein écran, téléchargement.
+- Identité visuelle : typographie Geist, palette encre et papier, icônes vectorielles, trois niveaux d'arrondi seulement.
+- Dossiers : création, renommage et suppression ; l'analyse suggère un nouveau dossier quand aucun ne convient, et les expéditeurs récurrents rangés en vrac sont proposés comme dossiers.
+- Connexion par mot de passe en plus du lien par e-mail.
+
+**Prochaine étape** : test sur une dizaine de courriers réels, puis app mobile.
+
 ## 2 décembre 2026 (soir) — Premier courrier réel traité
 
 - Base de données en ligne dans l'UE (Dublin), fonctions serveur déployées, app web lancée.
