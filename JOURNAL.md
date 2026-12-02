@@ -1,5 +1,13 @@
 # Journal de bord
 
+## 2 décembre 2026 (soir) — Premier courrier réel traité
+
+- Base de données en ligne dans l'UE (Dublin), fonctions serveur déployées, app web lancée.
+- Premier document réel : un mémento fiscal de l'administration. Expéditeur, type de document, résumé et 7 références (SIRET, numéros d'obligations fiscales, n° de TVA) extraits correctement ; rangé dans « Impôts » ; reconnu comme simple information, donc aucune tâche créée.
+- Trois corrections de mise en route : droits d'accès aux tables, format de réponse imposé à l'IA, affichage des erreurs.
+
+**Prochaine étape** : tester sur une dizaine de courriers variés (URSSAF, banque, assurance, relance, publicité), puis app mobile.
+
 ## 2 décembre 2026 — Lancement et semaine 1
 
 **Décisions**
