@@ -46,3 +46,8 @@ L'adresse de dépôt va recevoir tout ce qu'une boîte mail reçoit, y compris l
 2. **Pendant l'analyse, sur le contenu.** L'IA distingue une publicité ou une newsletter d'une vraie prise de contact. Le message d'un particulier ou d'un prospect qui écrit pour un sujet précis devient une demande de contact, avec une tâche « Répondre à… » à valider.
 
 Rien n'est supprimé : les messages écartés sont rangés dans un onglet « Filtrés » qui indique la raison du tri. Chaque message peut y être repêché en un clic. L'utilisateur peut aussi poser ses propres règles : toujours accepter une adresse, bloquer un domaine.
+
+### Bilan du 2 décembre et suite
+
+Fin de la première journée : le cœur du produit fonctionne de bout en bout sur du vrai courrier, de la lecture IA jusqu'à l'agenda.
+- **Prochaine étape :** brancher la réception des e-mails en production (domaine scan.horizonmakers.fr), puis tester sur une dizaine de courriers réels avant d'attaquer l'app mobile.
