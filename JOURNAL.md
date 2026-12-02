@@ -37,3 +37,12 @@
 - Tests automatiques : moteur, signature des e-mails, agenda, et cloisonnement entre entreprises.
 
 **Prochaine étape** : app mobile.
+
+### Filtrage des e-mails
+
+L'adresse de dépôt va recevoir tout ce qu'une boîte mail reçoit, y compris le bruit. Le tri se fait maintenant en deux étapes :
+
+1. **Avant l'IA, sur les en-têtes du message.** Un envoi de masse se reconnaît à ses en-têtes : lien de désabonnement, liste de diffusion, plateforme d'e-mailing. Un spam est signalé par le fournisseur, et une réponse automatique l'est par ses propres marqueurs. Ces messages sont écartés sans être analysés, ce qui ne coûte rien. Les expéditeurs de l'administration (impots.gouv, URSSAF, CAF, Ameli…) ne sont jamais écartés, même lorsqu'ils envoient en masse.
+2. **Pendant l'analyse, sur le contenu.** L'IA distingue une publicité ou une newsletter d'une vraie prise de contact. Le message d'un particulier ou d'un prospect qui écrit pour un sujet précis devient une demande de contact, avec une tâche « Répondre à… » à valider.
+
+Rien n'est supprimé : les messages écartés sont rangés dans un onglet « Filtrés » qui indique la raison du tri. Chaque message peut y être repêché en un clic. L'utilisateur peut aussi poser ses propres règles : toujours accepter une adresse, bloquer un domaine.
