@@ -21,6 +21,9 @@ Les mêmes demandes arrivent aussi par e-mail, noyées entre les newsletters.
 4. **Tâches proposées** : « Payer l'appel de cotisations URSSAF avant le 15 janvier », « Répondre à la mise en demeure »…
 5. **Validation humaine** : rien n'est créé sans un clic de l'utilisateur. Il corrige, coche, valide.
 6. **Agenda** : les échéances validées apparaissent dans Google Agenda, Apple Calendrier ou Outlook, avec un rappel. Une tâche cochée met l'agenda à jour.
+7. **Calendrier des obligations** : à partir du SIREN et de quelques questions, les déclarations et paiements de l'année (Urssaf, TVA, CFE, impôts) avec leur source officielle, et une alerte quand un avis attendu n'est pas arrivé.
+
+Chaque proposition de l'IA est signalée comme telle, avec son niveau de fiabilité et la phrase du document qui la justifie.
 
 La publicité et les simples informations sont reconnues et mises de côté, sans créer de tâche. Les obligations qui reviennent (TVA, cotisations, déclarations annuelles) deviennent des rappels récurrents. L'utilisateur peut créer ses propres dossiers, et l'app lui en suggère d'après le courrier reçu.
 
@@ -80,6 +83,7 @@ Le courrier d'une entreprise est sensible. Nos engagements, formulés honnêteme
 
 - [x] **Semaine 1** — Moteur de lecture IA, adresse de dépôt (scanners + e-mails), app web de validation, dossiers, tâches, agenda *(premier courrier réel lu et classé le 2 décembre 2026 ; ajoutés le même jour : visionneuse de documents, rappels récurrents, gestion et suggestion de dossiers, filtrage des e-mails)*
 - [x] Réception des e-mails en production (adresse de dépôt sur scan.horizonmakers.fr, région UE) *(3 décembre 2026)*
+- [x] Mise en ligne automatique, double authentification, transparence de l'IA, calendrier des obligations *(3 décembre 2026)*
 - [ ] **En cours** — Test sur une dizaine de courriers réels
 - [ ] **Semaine 2** — App mobile iOS / Android : scan du courrier avec détection automatique des bords
 - [ ] **Semaine 3** — App ordinateur Mac / Windows : dossier surveillé et scan réseau
