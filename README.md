@@ -79,7 +79,8 @@ Le courrier d'une entreprise est sensible. Nos engagements, formulés honnêteme
 ## Feuille de route
 
 - [x] **Semaine 1** — Moteur de lecture IA, adresse de dépôt (scanners + e-mails), app web de validation, dossiers, tâches, agenda *(premier courrier réel lu et classé le 2 décembre 2026 ; ajoutés le même jour : visionneuse de documents, rappels récurrents, gestion et suggestion de dossiers, filtrage des e-mails)*
-- [ ] **En cours** — Réception des e-mails en production (adresse de dépôt sur scan.horizonmakers.fr), puis test sur une dizaine de courriers réels
+- [x] Réception des e-mails en production (adresse de dépôt sur scan.horizonmakers.fr, région UE) *(3 décembre 2026)*
+- [ ] **En cours** — Test sur une dizaine de courriers réels
 - [ ] **Semaine 2** — App mobile iOS / Android : scan du courrier avec détection automatique des bords
 - [ ] **Semaine 3** — App ordinateur Mac / Windows : dossier surveillé et scan réseau
 - [ ] **Semaine 4** — Bêta privée avec 5 à 10 TPE

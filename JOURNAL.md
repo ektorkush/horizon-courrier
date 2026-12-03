@@ -51,3 +51,21 @@ Rien n'est supprimé : les messages écartés sont rangés dans un onglet « Fil
 
 Fin de la première journée : le cœur du produit fonctionne de bout en bout sur du vrai courrier, de la lecture IA jusqu'à l'agenda.
 - **Prochaine étape :** brancher la réception des e-mails en production (domaine scan.horizonmakers.fr), puis tester sur une dizaine de courriers réels avant d'attaquer l'app mobile.
+
+## 3 décembre 2026
+
+### La réception des e-mails est en service
+L'adresse de dépôt de chaque entreprise fonctionne désormais pour de vrai. Les e-mails passent par un service de réception hébergé en Union européenne, qui les transmet à l'application ; la messagerie habituelle du domaine n'est pas touchée. Premier essai sur trois vrais messages :
+- une inscription à une certification, transférée depuis Gmail, a été lue avec son échéance et rangée ;
+- une newsletter transférée a été reconnue et mise de côté ;
+- une prise de contact a été classée dans « Clients », avec la tâche « Répondre à… ».
+
+### Leçons du premier essai
+- **E-mails transférés :** l'expéditeur technique est celui qui transfère, souvent une adresse Gmail. L'application retrouve maintenant l'expéditeur d'origine dans le message cité.
+- **Messageries grand public :** l'application ne propose plus de bloquer tout un domaine comme gmail.com ou orange.fr, ce qui écarterait tous les particuliers. Seule l'adresse précise peut être bloquée.
+- **Lecture des e-mails :** les liens de suivi interminables sont remplacés par une étiquette courte qui affiche seulement le site.
+
+### Confort
+- Un point vert sur l'icône Courrier signale le courrier à valider, et le nombre apparaît dans le titre de l'onglet.
+- **Sous-dossiers :** l'arborescence va jusqu'à trois niveaux (par exemple Clients › Dupont › Devis). L'IA range le courrier dans le sous-dossier le plus précis.
+- **Glisser-déposer :** on peut réordonner les dossiers, ranger un dossier dans un autre ou déplacer un courrier, avec un repère qui montre où il va tomber.
