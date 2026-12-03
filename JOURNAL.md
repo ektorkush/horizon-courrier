@@ -87,3 +87,12 @@ Nouvel onglet **Échéances**. À partir du SIREN, l'application interroge l'ann
 - **Courrier attendu, pas reçu** : à partir du 15 novembre, si aucun avis de CFE n'est arrivé, l'application le signale. Cet avis n'est jamais envoyé par la poste ; c'est le genre d'oubli qui coûte une majoration.
 
 **Prochaine étape** : test sur une dizaine de courriers réels, puis recherche des premières entreprises de la bêta.
+
+## 4 décembre 2026 (nuit) — Accueil, données et préparation de la bêta
+
+- **Bandeau d'accueil** sur la page Courrier : bonjour, nombre de courriers à valider et prochaine échéance, sur un fond de lignes d'encre qui ondulent doucement (en pause hors écran, figé si l'utilisateur limite les animations).
+- **Bien démarrer** : trois étapes vérifiées d'après les données réelles (profil de l'entreprise, premiers e-mails transférés, premier courrier validé), avec l'adresse de dépôt copiable en un clic.
+- **Vos données** : export complet en une archive (documents d'origine rangés par dossier, tableaux ouvrables dans Excel, données complètes) et suppression définitive du compte, directement depuis les réglages.
+- Textes légaux rédigés (mentions, conditions d'utilisation, confidentialité, sous-traitants), en relecture avant publication.
+
+**Prochaine étape** : test sur une dizaine de courriers réels, publication des textes légaux, puis recherche globale et export comptable.
