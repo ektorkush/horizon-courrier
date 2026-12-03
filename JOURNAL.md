@@ -69,3 +69,21 @@ L'adresse de dépôt de chaque entreprise fonctionne désormais pour de vrai. Le
 - Un point vert sur l'icône Courrier signale le courrier à valider, et le nombre apparaît dans le titre de l'onglet.
 - **Sous-dossiers :** l'arborescence va jusqu'à trois niveaux (par exemple Clients › Dupont › Devis). L'IA range le courrier dans le sous-dossier le plus précis.
 - **Glisser-déposer :** on peut réordonner les dossiers, ranger un dossier dans un autre ou déplacer un courrier, avec un repère qui montre où il va tomber.
+
+### En ligne, et plus sûr
+- L'application est accessible sur son adresse définitive, et chaque modification validée par les tests est mise en ligne automatiquement, base de données comprise.
+- Les e-mails de connexion partent du domaine horizonmakers.fr au lieu d'un expéditeur générique.
+- **Double authentification** facultative : un code à 6 chiffres en plus du mot de passe ou du lien. La règle est appliquée par la base de données elle-même : un mot de passe volé ne suffit pas à lire les courriers.
+- Mode sombre, réglages réorganisés, tâches filtrables par dossier.
+
+### L'IA montre ses preuves
+Chaque courrier porte la mention « Lu par l'IA » avec un niveau de fiabilité. Sous chaque échéance et chaque tâche proposée, l'application cite la phrase du document qui la justifie. Une citation que l'on ne retrouve pas mot pour mot dans le texte est écartée : l'IA ne peut pas inventer sa preuve. C'est aussi une réponse à l'obligation de transparence du règlement européen sur l'IA.
+
+### Le calendrier des obligations
+Nouvel onglet **Échéances**. À partir du SIREN, l'application interroge l'annuaire officiel des entreprises, pose quelques questions (statut, TVA, rythme Urssaf, salariés) et établit les déclarations et paiements des douze prochains mois : chiffre d'affaires Urssaf, TVA, CFE, déclaration de revenus, DSN, facturation électronique. Chaque échéance cite sa source officielle.
+- Les dates que l'administration fixe au cas par cas (TVA entre le 15 et le 24 du mois, déclaration de revenus selon le département) sont marquées « à vérifier », avec l'alerte au plus tôt.
+- Les reports de week-end et de jours fériés sont calculés.
+- La fin du régime simplifié de TVA au 1er janvier 2027 est prise en compte : dernière déclaration annuelle pour 2026, puis déclarations trimestrielles ou mensuelles.
+- **Courrier attendu, pas reçu** : à partir du 15 novembre, si aucun avis de CFE n'est arrivé, l'application le signale. Cet avis n'est jamais envoyé par la poste ; c'est le genre d'oubli qui coûte une majoration.
+
+**Prochaine étape** : test sur une dizaine de courriers réels, puis recherche des premières entreprises de la bêta.
