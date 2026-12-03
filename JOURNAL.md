@@ -77,7 +77,7 @@ L'adresse de dépôt de chaque entreprise fonctionne désormais pour de vrai. Le
 - Mode sombre, réglages réorganisés, tâches filtrables par dossier.
 
 ### L'IA montre ses preuves
-Chaque courrier porte la mention « Lu par l'IA » avec un niveau de fiabilité. Sous chaque échéance et chaque tâche proposée, l'application cite la phrase du document qui la justifie. Une citation que l'on ne retrouve pas mot pour mot dans le texte est écartée : l'IA ne peut pas inventer sa preuve. C'est aussi une réponse à l'obligation de transparence du règlement européen sur l'IA.
+Chaque courrier porte la mention « Lu par l'IA » avec un niveau de fiabilité. Sous chaque échéance et chaque tâche proposée, l'application cite la phrase du document qui la justifie. Une citation que l'on ne retrouve pas mot pour mot dans le texte est écartée : l'IA ne peut pas inventer sa preuve. Cela va dans le sens des exigences de transparence du règlement européen sur l'IA.
 
 ### Le calendrier des obligations
 Nouvel onglet **Échéances**. À partir du SIREN, l'application interroge l'annuaire officiel des entreprises, pose quelques questions (statut, TVA, rythme Urssaf, salariés) et établit les déclarations et paiements des douze prochains mois : chiffre d'affaires Urssaf, TVA, CFE, déclaration de revenus, DSN, facturation électronique. Chaque échéance cite sa source officielle.
