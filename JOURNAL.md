@@ -88,6 +88,15 @@ Nouvel onglet **Échéances**. À partir du SIREN, l'application interroge l'ann
 
 **Prochaine étape** : test sur une dizaine de courriers réels, puis recherche des premières entreprises de la bêta.
 
+## 4 décembre 2026 (nuit) — Accueil, données et préparation de la bêta
+
+- **Bandeau d'accueil** sur la page Courrier : bonjour, nombre de courriers à valider et prochaine échéance, sur un fond de lignes d'encre qui ondulent doucement (en pause hors écran, figé si l'utilisateur limite les animations).
+- **Bien démarrer** : trois étapes vérifiées d'après les données réelles (profil de l'entreprise, premiers e-mails transférés, premier courrier validé), avec l'adresse de dépôt copiable en un clic.
+- **Vos données** : export complet en une archive (documents d'origine rangés par dossier, tableaux ouvrables dans Excel, données complètes) et suppression définitive du compte, directement depuis les réglages.
+- Textes légaux rédigés (mentions, conditions d'utilisation, confidentialité, sous-traitants), en relecture avant publication.
+
+**Prochaine étape** : test sur une dizaine de courriers réels, publication des textes légaux, puis recherche globale et export comptable.
+
 ## 5 décembre 2026 — Réception fiabilisée, prix et textes légaux en ligne
 
 - **E-mails transférés depuis Outlook** : le courrier d'origine, joint en pièce jointe, est désormais ouvert et lu ; l'expéditeur réel est retrouvé même quand le message a été transféré plusieurs fois.
@@ -97,12 +106,3 @@ Nouvel onglet **Échéances**. À partir du SIREN, l'application interroge l'ann
 - **Textes légaux publiés** dans l'app, lisibles sans compte : mentions légales, conditions d'utilisation, confidentialité et liste des sous-traitants. L'acceptation est indiquée à la connexion et enregistrée avec la version des textes.
 
 **Prochaine étape** : test sur des courriers papier photographiés, puis recherche globale et export comptable.
-
-## 4 décembre 2026 (nuit) — Accueil, données et préparation de la bêta
-
-- **Bandeau d'accueil** sur la page Courrier : bonjour, nombre de courriers à valider et prochaine échéance, sur un fond de lignes d'encre qui ondulent doucement (en pause hors écran, figé si l'utilisateur limite les animations).
-- **Bien démarrer** : trois étapes vérifiées d'après les données réelles (profil de l'entreprise, premiers e-mails transférés, premier courrier validé), avec l'adresse de dépôt copiable en un clic.
-- **Vos données** : export complet en une archive (documents d'origine rangés par dossier, tableaux ouvrables dans Excel, données complètes) et suppression définitive du compte, directement depuis les réglages.
-- Textes légaux rédigés (mentions, conditions d'utilisation, confidentialité, sous-traitants), en relecture avant publication.
-
-**Prochaine étape** : test sur une dizaine de courriers réels, publication des textes légaux, puis recherche globale et export comptable.
