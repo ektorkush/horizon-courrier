@@ -119,4 +119,6 @@ Nouvel onglet **Échéances**. À partir du SIREN, l'application interroge l'ann
 
   Chaque utilisateur les règle lui-même, et chaque e-mail permet de se désabonner en un clic.
 
-**Prochaine étape** : activer l'envoi des alertes, puis invitations (équipe et comptable invité) et abonnement.
+- **Équipe** : le propriétaire invite par e-mail jusqu'à deux utilisateurs et un comptable. Le comptable consulte les courriers et télécharge l'export comptable, sans rien pouvoir modifier ; la base de données elle-même l'en empêche. Un même compte peut suivre plusieurs entreprises et passer de l'une à l'autre, chacune restant cloisonnée.
+
+**Prochaine étape** : activer l'envoi des alertes, puis l'abonnement payant.
