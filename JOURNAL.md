@@ -106,3 +106,17 @@ Nouvel onglet **Échéances**. À partir du SIREN, l'application interroge l'ann
 - **Textes légaux publiés** dans l'app, lisibles sans compte : mentions légales, conditions d'utilisation, confidentialité et liste des sous-traitants. L'acceptation est indiquée à la connexion et enregistrée avec la version des textes.
 
 **Prochaine étape** : test sur des courriers papier photographiés, puis recherche globale et export comptable.
+
+## 5 décembre 2026 (soir) — Logo, page de présentation, recherche, export comptable et alertes
+
+- **Logo** : un timbre bleu à bords perforés, avec un soleil orange posé sur l'horizon. Il figure dans l'app, sur l'écran de connexion, dans les e-mails de connexion, en icône d'onglet et en icône d'application.
+- **Page de présentation** en ligne sur [horizonmakers.fr/courrier](https://horizonmakers.fr/courrier/). Juste sous l'accroche, une liste montre les huit choses que fait Horizon Courrier, chacune avec un exemple concret.
+- **Recherche dans tous les courriers** : par expéditeur, objet, numéro de facture ou de contrat, montant ou dossier, sans tenir compte des accents. Chacun ne trouve que les courriers de son entreprise ; la base de données elle-même l'impose.
+- **Export comptable** : on choisit une période (mois, trimestre, année ou dates libres) et on obtient une archive à envoyer au comptable. Elle contient un tableau Excel des courriers (montant, échéance, références) et les pièces d'origine, classées par date.
+- **Alertes par e-mail** :
+  - un récapitulatif à 7 h, envoyé seulement les jours où une échéance approche, où une tâche passe en retard ou quand un courrier attend d'être validé ;
+  - une alerte immédiate pour un courrier critique.
+
+  Chaque utilisateur les règle lui-même, et chaque e-mail permet de se désabonner en un clic.
+
+**Prochaine étape** : activer l'envoi des alertes, puis invitations (équipe et comptable invité) et abonnement.
