@@ -122,3 +122,10 @@ Nouvel onglet **Échéances**. À partir du SIREN, l'application interroge l'ann
 - **Équipe** : le propriétaire invite par e-mail jusqu'à deux utilisateurs et un comptable. Le comptable consulte les courriers et télécharge l'export comptable, sans rien pouvoir modifier ; la base de données elle-même l'en empêche. Un même compte peut suivre plusieurs entreprises et passer de l'une à l'autre, chacune restant cloisonnée.
 
 **Prochaine étape** : activer l'envoi des alertes, puis l'abonnement payant.
+
+## 7 décembre 2026 — Alertes activées et abonnement
+
+- **Alertes par e-mail en service** : l'envoi passe par Resend, comme les e-mails de connexion. Un premier récapitulatif d'exemple est bien arrivé.
+- **Abonnement** : les offres Solo et TPE se paient par carte via Stripe, au mois ou à l'année, avec un tarif fondateur pour les 50 premiers abonnés. On peut s'abonner pendant la bêta, mais rien n'est prélevé avant le 1er avril 2027. Les prix, la TVA et l'espace client (carte, factures, résiliation) sont créés automatiquement dans Stripe. Testé de bout en bout en mode test.
+
+**Avant d'encaisser pour de vrai** : passer l'hébergement en offre commerciale, compléter les mentions de facturation dans Stripe, puis remplacer la clé de test par la clé réelle.
