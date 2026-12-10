@@ -129,3 +129,15 @@ Nouvel onglet **Échéances**. À partir du SIREN, l'application interroge l'ann
 - **Abonnement** : les offres Solo et TPE se paient par carte via Stripe, au mois ou à l'année, avec un tarif fondateur pour les 50 premiers abonnés. On peut s'abonner pendant la bêta, mais rien n'est prélevé avant le 1er avril 2027. Les prix, la TVA et l'espace client (carte, factures, résiliation) sont créés automatiquement dans Stripe. Testé de bout en bout en mode test.
 
 **Avant d'encaisser pour de vrai** : passer l'hébergement en offre commerciale, compléter les mentions de facturation dans Stripe, puis remplacer la clé de test par la clé réelle.
+
+## 10 décembre 2026 — Vérifier avant de payer
+
+Horizon Courrier contrôle désormais chaque courrier qui demande un paiement avant que l'entreprise ne paie :
+
+- L'IBAN est comparé à celui des paiements précédents au même fournisseur. Un changement de banque ou de pays déclenche une alerte rouge.
+- L'entreprise émettrice est vérifiée dans le répertoire officiel : elle doit exister, être active et porter le bon nom.
+- L'adresse d'envoi est examinée : un domaine qui imite un vrai (« edf-facturation.fr », « ursaf.fr ») ou inhabituel pour ce fournisseur est signalé.
+- L'IA relève les phrases typiques des arnaques (« notre banque a changé », « à régler aujourd'hui », « restez discret ») et les cite telles quelles.
+- En cas de doute, l'app propose un contre-appel au numéro des courriers précédents, jamais à celui du courrier suspect.
+
+Les IBAN ne sont jamais conservés en clair dans l'historique. C'est une aide à la décision, pas une garantie.
